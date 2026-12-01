@@ -11,9 +11,9 @@
     "test": "tsx --test lib/ai/widget.test.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.142",
+    "@ai-sdk/anthropic": "^4.0.111",
     "@vercel/functions": "^2.0.0",
-    "ai": "^6.0.330",
+    "ai": "^7.0.184",
     "next": "16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
