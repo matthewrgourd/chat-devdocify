@@ -22,6 +22,7 @@ Nothing else is served. This repo started as the Vercel AI Chatbot template; the
 |---|---|---|
 | `ANTHROPIC_API_KEY` | Yes | Model calls. |
 | `REDIS_URL` or `KV_URL` | For the rate limit | Any Redis, such as Upstash from the Vercel Marketplace. Without it, requests are not limited. |
+| `CRON_SECRET` | With Redis | Vercel sends it with the daily cron to `/api/keepalive`, which pings Redis so a free Upstash database is not archived for inactivity. |
 
 ## Develop
 

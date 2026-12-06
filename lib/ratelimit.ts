@@ -5,7 +5,7 @@ const TTL_SECONDS = 60 * 60;
 // request is counted too. After that, an unreachable Redis is skipped at once.
 const CONNECT_WAIT_MS = 1000;
 // Upstash connected through the Vercel Marketplace sets KV_URL.
-const REDIS_URL = process.env.REDIS_URL ?? process.env.KV_URL;
+export const REDIS_URL = process.env.REDIS_URL ?? process.env.KV_URL;
 
 let client: ReturnType<typeof createClient> | null = null;
 let connecting: Promise<unknown> | null = null;
